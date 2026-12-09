@@ -9,26 +9,41 @@ I'm a B.Tech Computer Science student passionate about building modern, responsi
 - 💡 Interested in Full Stack Development and Cloud Technologies.
 - 🎯 Focused on improving problem-solving and software development skills.
 
+<table>
+<tr>
+<td valign="top" width="50%">
+
 ### 🛠️ Technical Skills
 
-- **Languages:** C, Java, Python, JavaScript
-- **Core CS:** OOP, DBMS, SQL, DSA,
-- **Frontend:** HTML5, CSS3, React.js, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs, CRUD
-- **Databases:** MongoDB, MySQL
-- **Tools:** Git, GitHub, VS Code, Vercel, Netlify
-- **AI Tools:** Cursor IDE, Claude Code, Antigravity
+<ul>
+<li><b>Languages:</b> C, Java, Python, JavaScript</li>
+<li><b>Core CS:</b> OOP, DBMS, SQL, DSA</li>
+<li><b>Frontend:</b> HTML5, CSS3, React.js, Tailwind CSS</li>
+<li><b>Backend:</b> Node.js, Express.js, REST APIs, CRUD</li>
+<li><b>Databases:</b> MongoDB, MySQL</li>
+<li><b>Tools:</b> Git, GitHub, VS Code, Vercel, Netlify</li>
+<li><b>AI Tools:</b> Cursor IDE, Claude Code, Antigravity</li>
+</ul>
+
+</td>
+<td valign="top" width="50%">
 
 ### 💡 Core Competencies
 
-- Problem Solving & Logical Thinking
-- Object-Oriented Programming
-- API Development & Integration
-- Database Management
-- Frontend-Backend Integration
-- Authentication & Role-Based Access
-- Responsive Web Design
-- Debugging & Team Collaboration
+<ul>
+<li>Problem Solving & Logical Thinking</li>
+<li>Object-Oriented Programming</li>
+<li>API Development & Integration</li>
+<li>Database Management</li>
+<li>Frontend-Backend Integration</li>
+<li>Authentication & Role-Based Access</li>
+<li>Responsive Web Design</li>
+<li>Debugging & Team Collaboration</li>
+</ul>
+
+</td>
+</tr>
+</table>
 
 ### 🌱 Currently Learning
 
@@ -39,6 +54,7 @@ I'm a B.Tech Computer Science student passionate about building modern, responsi
 ### 🎯 Areas of Interest
 
 Software Development | Full Stack Development | Frontend | Backend | DevOps
+
 ### 🚀 Featured Projects
 
 - CivicConnect – Community-based public issue reporting platform.
@@ -47,8 +63,8 @@ Software Development | Full Stack Development | Frontend | Backend | DevOps
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/adarsh-html15
-- LinkedIn: Add your LinkedIn profile URL
-- Email: mauryadarsh15@gmail.com
+- GitHub: [https://github.com/adarsh-html15](https://github.com/adarsh-html15)
+- LinkedIn: [https://www.linkedin.com/in/adarsh-maurya-317932241](https://www.linkedin.com/in/adarsh-maurya-317932241)
+- Email: [mauryadarsh15@gmail.com](mailto:mauryadarsh15@gmail.com)
 
 **Always learning, building, and improving.** 🚀
