@@ -9,13 +9,36 @@ I'm a B.Tech Computer Science student passionate about building modern, responsi
 - 💡 Interested in Full Stack Development and Cloud Technologies.
 - 🎯 Focused on improving problem-solving and software development skills.
 
-### 🛠️ Tech Stack
+### 🛠️ Technical Skills
 
-- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Database:** MongoDB, MySQL, SQLite
-- **Tools:** Git, GitHub, VS Code
+- **Languages:** C, Java, Python, JavaScript
+- **Core CS:** OOP, DBMS, SQL, DSA,
+- **Frontend:** HTML5, CSS3, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, CRUD
+- **Databases:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code, Vercel, Netlify
+- **AI Tools:** Cursor IDE, Claude Code, Antigravity
 
+### 💡 Core Competencies
+
+- Problem Solving & Logical Thinking
+- Object-Oriented Programming
+- API Development & Integration
+- Database Management
+- Frontend-Backend Integration
+- Authentication & Role-Based Access
+- Responsive Web Design
+- Debugging & Team Collaboration
+
+### 🌱 Currently Learning
+
+- Advanced React.js & Backend Development
+- AWS & Cloud Computing
+- Docker & CI/CD
+
+### 🎯 Areas of Interest
+
+Software Development | Full Stack Development | Frontend | Backend | DevOps
 ### 🚀 Featured Projects
 
 - CivicConnect – Community-based public issue reporting platform.
