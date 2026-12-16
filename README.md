@@ -17,7 +17,7 @@ I'm a B.Tech Computer Science student passionate about building modern, responsi
 
 <ul>
 <li><b>Languages:</b> C, Java, Python, JavaScript</li>
-<li><b>Core CS:</b> OOP, DBMS, SQL, DSA</li>
+<li><b>Core CS:</b> OOPs, DBMS, SQL, DSA</li>
 <li><b>Frontend:</b> HTML5, CSS3, React.js, Tailwind CSS</li>
 <li><b>Backend:</b> Node.js, Express.js, REST APIs, CRUD</li>
 <li><b>Databases:</b> MongoDB, MySQL</li>
